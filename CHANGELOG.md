@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- Bumped the `vite` override floor from `^6.4.5` to `^6.4.6` for
+  CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 (critical: remote code execution through
+  a network-exposed development server). vite is only a docs-site (vitepress)
+  dev dependency and is not shipped in the `hone` binary.
 - Bumped the `vite` override floor from `^6.4.3` to `^6.4.5` (resolves 6.4.5)
   for CVE-2026-112942 / GHSA-587h-7wmj-h5pm (bundled `launch-editor`
   `fs.existsSync()` check bypass on Windows). It also covers CVE-2026-112943 /
